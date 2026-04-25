@@ -1,0 +1,12 @@
+# Local artifacts — never tracked here. The CI workflow uploads them
+# directly to GitHub Releases via tauri-action; no working-tree files
+# are needed.
+*.dmg
+*.exe
+*.AppImage
+*.deb
+*.msi
+*.app
+*.zip
+*.tar.gz
+.DS_Store
