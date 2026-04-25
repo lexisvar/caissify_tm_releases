@@ -54,7 +54,28 @@ To open:
 
 You only need to do this once. Future launches work normally.
 
-Signed and notarised macOS builds are planned for v0.2.0.
+#### "I clicked Cancel and now the app won't open at all"
+
+If you clicked **Cancel** instead of **Open** the first time, macOS marks
+the app as quarantine-denied and silently refuses to launch it
+afterwards (no prompt, no error, double-click does nothing). To
+recover:
+
+1. **System Settings → Privacy & Security**, scroll to the bottom.
+2. Look for a yellow banner: *"Caissify Tournament Manager was
+   blocked from use because it is not from an identified developer."*
+3. Click **Open Anyway** → confirm in the dialog.
+
+If the banner isn't there, run this in Terminal as a one-liner:
+
+```sh
+xattr -dr com.apple.quarantine "/Applications/Caissify Tournament Manager.app"
+```
+
+then double-click the app normally.
+
+Signed and notarised macOS builds are planned for v0.2.0 — these
+workarounds will no longer be necessary.
 
 ### Windows
 
